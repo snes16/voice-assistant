@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: voice-assistant
+Version: 0.1.0
+Summary: Local voice assistant pipeline with STT, GPT-OSS dialog core, and TTS.
+Author: danil
+Requires-Python: >=3.10
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: typer[all]>=0.12.3
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: sounddevice>=0.4.6
+Requires-Dist: soundfile>=0.12.0
+Requires-Dist: pydub>=0.25.1
+Requires-Dist: faster-whisper>=0.10.0
+Requires-Dist: torch>=2.2.0
+Requires-Dist: torchaudio>=2.2.0
+Requires-Dist: transformers>=4.44.0
+Requires-Dist: accelerate>=0.34.0
+Requires-Dist: sentencepiece>=0.2.0
+Requires-Dist: chromadb>=0.4.24
+Requires-Dist: langchain>=0.2.0
+Requires-Dist: pyyaml>=6.0.0
+Requires-Dist: omegaconf>=2.3.0
+Provides-Extra: dev
+Requires-Dist: black>=24.3.0; extra == "dev"
+Requires-Dist: ruff>=0.5.0; extra == "dev"
+Requires-Dist: pytest>=8.2.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23.0; extra == "dev"
+Requires-Dist: mypy>=1.10.0; extra == "dev"

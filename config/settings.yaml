@@ -1,0 +1,20 @@
+stt:
+  engine: whisper
+  model_size: small
+  device: cuda  # Используется GPU (RTX 3060 Laptop)
+  compute_type: float16  # Оптимизировано для GPU (быстрее и точнее чем int8_float16)
+
+llm:
+  base_url: http://127.0.0.1:11434
+  model: gpt-oss
+  timeout: 120
+  system_prompt: "Ты — дружелюбный русскоязычный ассистент."
+  max_history: 8
+
+tts:
+  engine: silero
+  speaker: aidar
+  sample_rate: 48000
+
+audio_dir: data/tmp_audio
+

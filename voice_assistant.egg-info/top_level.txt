@@ -1,0 +1,6 @@
+config
+llm
+scripts
+services
+stt
+tts
